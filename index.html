@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Sports Zone - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>The Sports Zone</h1>
+        <p>Your home for basketball and football</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="bears.html">Chicago Bears</a>
+        <a href="lakers.html">LA Lakers</a>
+        <a href="illini.html">Illinois Basketball</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Welcome to The Sports Zone</h2>
+            <p>
+                Welcome to The Sports Zone! This website covers three
+                popular sports teams: the Chicago Bears, Los Angeles Lakers,
+                and Illinois Fighting Illini basketball team.
+            </p>
+            <p>
+                Explore each team's history, learn about the teams,
+                and test your sports knowledge.
+            </p>
+        </section>
+
+        <section>
+            <h2>Featured Teams</h2>
+
+            <div class="team-container">
+
+                <div class="team-card">
+                    <img src="images/bears.jpg" alt="Chicago Bears football team">
+                    <h3>Chicago Bears</h3>
+                    <p>Learn about one of the NFL's historic football teams.</p>
+                    <a href="bears.html">Learn More</a>
+                </div>
+
+                <div class="team-card">
+                    <img src="images/lakers.jpg" alt="Los Angeles Lakers basketball team">
+                    <h3>Los Angeles Lakers</h3>
+                    <p>Explore the history of one of basketball's famous teams.</p>
+                    <a href="lakers.html">Learn More</a>
+                </div>
+
+                <div class="team-card">
+                    <img src="images/illini.jpg" alt="Illinois Fighting Illini basketball team">
+                    <h3>Illinois Basketball</h3>
+                    <p>Learn about Fighting Illini basketball.</p>
+                    <a href="illini.html">Learn More</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Choose Your Team</h2>
+            <p>Select a team to learn a little more about it.</p>
+
+            <select id="teamSelect">
+                <option value="">Choose a team</option>
+                <option value="bears">Chicago Bears</option>
+                <option value="lakers">Los Angeles Lakers</option>
+                <option value="illini">Illinois Basketball</option>
+            </select>
+
+            <button id="teamButton">Show Team</button>
+
+            <p id="teamResult">Your team information will appear here.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by Easton Frederick</p>
+    </footer>
+
+</body>
+</html>
